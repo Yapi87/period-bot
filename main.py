@@ -392,5 +392,8 @@ def main():
 
     app.run_polling(close_loop=False)
 
+from web_keepalive import start as keepalive
+keepalive()
+
 if __name__ == "__main__":
     main()
